@@ -9,7 +9,7 @@
     :root {
       --background: #14171c;
       --text: #f1f3f5;
-      --accent: #6cb2ff;
+      --accent: #2f7bff;
     }
 
     /* 화면 전체: 내용을 가운데에 놓습니다 */
@@ -36,7 +36,7 @@
       line-height: 1.2;
     }
 
-    /* 취미, 올해 목표 */
+    /* 운동루틴, 올해 목표 */
     p {
       margin: 0 0 12px;
       font-size: 24px;
@@ -52,10 +52,11 @@
       display: block;
       margin-top: 4px;
       font-size: 18px;
+      color: var(--accent);
       visibility: hidden;
     }
 
-    /* "운동"에 마우스를 올리거나 휴대폰에서 누르면 보입니다 */
+    /* "운동루틴"에 마우스를 올리거나 휴대폰에서 누르면 보입니다 */
     .hobby:hover + .routine,
     .hobby:focus + .routine {
       visibility: visible;
@@ -66,10 +67,10 @@
   <main>
     <h1>김동우</h1>
     <p>
-      <span class="label">취미</span><span class="hobby" tabindex="0">운동</span>
+      <span class="hobby" tabindex="0">운동루틴</span>
       <span class="routine">push pull leg rest upper lower rest</span>
     </p>
-    <p><span class="label">올해 목표</span>be alpha</p>
+    <p>to be alpha</p>
   </main>
 </body>
 </html>
